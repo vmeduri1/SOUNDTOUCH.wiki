@@ -16,7 +16,7 @@ This page displays a sign up form
 * `GET /sign-up`
 * `POST /sign-up'
 
-## '/'
+## `/`
 This page displays the most recent songs with their artist and album cover, as well as a means to play, pause, rewind, and fast-forward them, on the bottom of the screen.
 * `GET /`
 
