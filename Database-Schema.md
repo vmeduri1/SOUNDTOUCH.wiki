@@ -1,5 +1,5 @@
 # Database Schema
-<img width="270" alt="Screen Shot 2021-04-25 at 3 00 19 PM" src="https://user-images.githubusercontent.com/71046664/116007794-18597680-a5d7-11eb-9c7a-874549224470.png">
+<img width="312" alt="Screen Shot 2021-04-25 at 5 30 55 PM" src="https://user-images.githubusercontent.com/71046664/116011761-4eedbc00-a5ec-11eb-8c00-61aa3783afcd.png">
 
 ##`users`
 | column name   | data type | details                   |
@@ -12,4 +12,15 @@
 | created_at    | timestamp | not null                  |
 | updated_at    | timestamp | not null                  |
 
+##`songs`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | int       | not null, primary key          |
+| name        | string    | not null                       |
+| artist      | string    | not null                       |
+| upload_id   | int       | not null, indexed, foreign key |
+| image_url   | string    |                                |
+| audio_url   | string    | not null                       |
+| created_at  | timestamp | not null                       |
+| updated_at  | timestamp | not null                       |
 
