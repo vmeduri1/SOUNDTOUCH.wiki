@@ -22,4 +22,4 @@
 | audio_url   | string    | not null                       |
 | created_at  | timestamp | not null                       |
 | updated_at  | timestamp | not null                       |
-*`upload_id` references `users` table
+* `upload_id` references `users` table
