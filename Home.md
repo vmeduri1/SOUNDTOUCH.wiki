@@ -13,6 +13,6 @@ API routes that return JSON and that will be used by the frontend routes for acc
 ## [Frontend Routes](https://github.com/vmeduri1/SoundTouch/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
 
-## [WireFrame](
+## [WireFrame](https://github.com/vmeduri1/SOUNDTOUCH/wiki/WireFrame)
 
 
