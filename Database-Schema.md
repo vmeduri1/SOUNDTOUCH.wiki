@@ -6,7 +6,7 @@
 |---------------|-----------|---------------------------|
 | id            | int       | not null, primary key     |
 | user_name     | string    | not null, unique          |
-| password      | string    | not null                  |
+| hashedPassword| string    | not null                  |
 | session_token | string    | not null, indexed, unique |
 | created_at    | timestamp | not null                  |
 | updated_at    | timestamp | not null                  |
