@@ -1,5 +1,6 @@
 # Database Schema
-<img width="300" alt="Screen Shot 2021-04-26 at 4 02 01 PM" src="https://user-images.githubusercontent.com/71046664/116150352-df89d200-a6a8-11eb-8d9d-06ca89a643db.png">
+<img width="309" alt="Screen Shot 2021-04-26 at 5 20 06 PM" src="https://user-images.githubusercontent.com/71046664/116158223-e538e500-a6b3-11eb-93a8-2a295d290b78.png">
+
 
 ## `users`
 | column name   | data type | details                   |
