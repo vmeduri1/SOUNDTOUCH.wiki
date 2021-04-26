@@ -17,7 +17,6 @@
 | id          | int       | not null, primary key          |
 | name        | string    | not null                       |
 | artist      | string    | not null                       |
-| upload_id   | int       | not null, indexed, foreign key |
 | image_url   | string    |                                |
 | audio_url   | string    | not null                       |
 | created_at  | timestamp | not null                       |
